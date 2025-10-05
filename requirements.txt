@@ -1,0 +1,7 @@
+streamlit
+pandas
+streamlit-option-menu
+matplotlib
+langchain-google-genai
+pypdf
+python-docx
